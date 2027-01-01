@@ -17,7 +17,7 @@ itsdangerous==2.2.0
 Jinja2==3.1.6
 lxml==6.1.2
 Mako==1.4.3
-MarkupSafe==3.0.3
+MarkupSafe==3.0.4
 orjson==3.11.9
 packaging==26.3
 pluggy==1.6.0
